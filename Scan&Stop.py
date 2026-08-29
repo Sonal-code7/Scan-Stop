@@ -143,4 +143,4 @@ with tab3:
 
     4. **Secure Your Phone:**
        * Uninstall the app after taking screenshots of transaction history and threatening messages for evidence.
-    """)
+    """) 
