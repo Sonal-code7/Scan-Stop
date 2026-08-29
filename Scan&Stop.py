@@ -1,23 +1,24 @@
 import streamlit as st
-import streamlit as st
 
-# --- LINK EXTERNAL CSS FILE ---
-def load_css(file_name):
-    with open(file_name, "r") as f:
+def load_css(filename):
+    with open(filename, "r") as f:
         st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
-# Run the function to connect your stylesheet
+# Run the function to connect your style file
 load_css("scanstyle.css")
-# ------------------------------
 
-# Rest of your app code goes below here...
-st.title("Scan & Stop")
+# 1. Main massive glowing center header
+st.markdown("<h1 class='cyber-center-title'>Scan&Stop</h1>", unsafe_allow_html=True)
 
+# 2. Secondary engine title header in cyan
+st.markdown("<h2 class='cyber-engine-title'> DIGITAL LOAN FRAUD DETECTION ENGINE</h2>", unsafe_allow_html=True)
 
-st.set_page_config(page_title="SCAN&STOP - RBI Scam Detector", page_icon="🛡️")
-
-st.title("🛡️Scan&Stop: Digital Loan Fraud Detection Engine")
+# 3. Your existing subtext line
 st.write("Protecting micro-borrowers from illegal loan apps, data theft, and extortion.")
+
+
+st.set_page_config(page_title="SCAN&STOP - RBI Scam Detector")
+
 
 # Sidebar - Quick Stats
 st.sidebar.header("💡 Did You Know?")
