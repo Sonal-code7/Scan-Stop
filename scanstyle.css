@@ -1,0 +1,67 @@
+@import url('https://googleapis.com');
+
+/* Main Cyber Blue Background & Global Font Override */
+html, body, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
+    background-color: #060b13 !important;
+    font-family: 'Share Tech Mono', monospace !important;
+}
+
+/* 1. FORCE THE BIG TITLE LINE TO GLOWING GREEN */
+/* This targets the exact inner markdown containers Streamlit builds for st.title and st.header */
+[data-testid="stHeader"] h1, 
+[data-testid="stAppViewContainer"] h1, 
+[data-testid="stMarkdownContainer"] h1,
+h1 span {
+    color: #00ff66 !important;
+    font-family: 'Share Tech Mono', monospace !important;
+    text-shadow: 0 0 10px rgba(0, 255, 102, 0.6) !important;
+    font-weight: bold !important;
+}
+
+/* 2. FORCE INPUT BOX LABELS (like Message Content) TO NEON GREEN */
+[data-testid="stWidgetLabel"] p, 
+label, 
+.stTextArea label {
+    color: #00ff66 !important;
+    font-family: 'Share Tech Mono', monospace !important;
+    text-shadow: 0 0 5px rgba(0, 255, 102, 0.3) !important;
+}
+
+/* 3. FORCE EVERYTHING ELSE TO WHITE */
+/* Targets subheaders, body text, tab titles, and descriptions */
+h2, h3, p, span, li, button[data-baseweb="tab"] span {
+    font-family: 'Share Tech Mono', monospace !important;
+    color: #ffffff !important;
+}
+
+/* Keep the big main title glowing line separate from normal h2/h3 rules */
+h1 {
+    border-bottom: 2px solid #00ccff !important; /* Electric Blue accent line */
+    padding-bottom: 12px !important;
+}
+
+/* Left Sidebar Layout Rules */
+[data-testid="stSidebar"] {
+    background-color: #0a1120 !important;
+    border-right: 2px solid #00ff66 !important;
+}
+
+/* Sidebar Text Override - keeps sidebar elements green */
+[data-testid="stSidebar"] p, 
+[data-testid="stSidebar"] span, 
+[data-testid="stSidebar"] h2 {
+    color: #00ff66 !important;
+}
+
+/* Input boxes styled like tactical computer terminals */
+textarea, input, div[data-baseweb="textarea"], div[data-baseweb="input"] {
+    background-color: #0d192b !important;
+    border: 1px solid #00ccff !important;
+    border-radius: 4px !important;
+    color: #ffffff !important;
+}
+
+/* Active tab bottom lines */
+button[aria-selected="true"] {
+    border-bottom-color: #00ff66 !important;
+}
