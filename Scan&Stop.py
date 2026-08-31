@@ -8,7 +8,9 @@ def load_css(filename):
             st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)      
     except FileNotFoundError:
         pass # Prevents crash if CSS file is missing locally
+    
 load_css ("scanstyle.css")
+
 # 1. Main massive glowing center header
 st.markdown("<h1 class='cyber-center-title'>Scan&Stop</h1>", unsafe_allow_html=True)
 
@@ -82,9 +84,9 @@ with tab1:
         else:
             st.warning("Please paste a message first.")
 
-# ---------------------------------------------------------
+# ------------------------------------------------
 # TAB 2: RISK SCORE CALCULATOR & LENDER CHECK
-# ---------------------------------------------------------
+# ------------------------------------------------
 with tab2:
     st.header("Assess Loan App Safety")
     st.subheader("1. Permission & Term Check")
@@ -137,9 +139,9 @@ with tab2:
         else:
             st.success("✅ LOW RISK: App meets basic safety guidelines.")
 
-# ---------------------------------------------------------
+# --------------------------------
 # TAB 3: EMERGENCY ACTION GUIDE
-# ---------------------------------------------------------
+# --------------------------------
 with tab3:
     st.header("Emergency Action Plan for Victims")
     st.write("If you or someone you know is currently being harassed by a fake loan app, follow these steps immediately:")
